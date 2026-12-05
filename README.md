@@ -11,6 +11,8 @@
 
 Emulatore didattico del disco cifrante di Leon Battista Alberti (1467), in un unico file HTML, della serie OFFICINA DEGLI ENIGMI. Pubblico: dagli 11 anni circa; durata prevista: circa 15 minuti. Machina N° 021 della serie.
 
+[Puoi usarlo qui](https://tagtthespellcaster.github.io/Machina-Albertiana/)
+
 ## Contenuto
 
 1. **Storia**: quattro schermate (chi era Alberti, il problema delle frequenze, l'idea del disco, cosa è semplificato), con le fonti. Su schermi larghi ogni schermata ha accanto una figura (linea del tempo, grafico delle frequenze, disco, confronto 24/26 caselle); sul telefono solo il testo.
